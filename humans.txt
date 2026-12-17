@@ -1,0 +1,4 @@
+/* TEAM */
+Project: Xuc Xac Tuong Tac
+Target Devices: Mobile, Desktop, Samsung Watch 40mm / 44mm
+Language: Vietnamese
